@@ -2,6 +2,8 @@
 <div align="center">
 <img src="./profile/header.svg" alt="monamarii - software, nature, photography, art, design and music" />
 
+<img src="./caterpillar.gif" width="100" alt="Pixel pet walking inside a frame">
+
 I am a software development student making small, curious things influenced by the natural world and the arts. I like projects that leave room for experimentation, atmosphere and play.
 
 <img src="./profile/currently.svg" alt="Currently" />
